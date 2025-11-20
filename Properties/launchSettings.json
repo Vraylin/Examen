@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Restaurante menu.": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
